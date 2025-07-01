@@ -8,7 +8,7 @@ First, prepare your environment and download the PMail binary. Replace `linux_ar
 
 ```bash
 mkdir -p ~/pmail-setup && cd ~/pmail-setup
-wget https://github.com/kelvinzer0/PMail-IPv6/releases/download/v2.8.7/linux_arm64.zip
+wget https://github.com/kelvinzer0/PMail-IPv6/releases/download/v2.8.8/linux_arm64.zip
 unzip linux_arm64.zip
 mv pmail_* pmail
 chmod +x pmail
